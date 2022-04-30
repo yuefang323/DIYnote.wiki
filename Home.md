@@ -1,7 +1,12 @@
-# Welcome to the DIYnote wiki, an [Evernote](https://evernote.com/) clone!
+# Welcome to the DIYnote wiki!
 
-DIYnote is a website where users can take notes about important 
+DIYnote, an [Evernote](https://evernote.com/) clone, is a website where users can take notes about DIY ideas.  
 
 ## [MVP Feature List](./MVP-feature-list)
 
-## [Data Scheme](./data-scheme)
+List of features needed for the minimum viable product, MVP
+
+## [Data Schema](./data-schema)
+
+Schema of the PostgresQL database
+
