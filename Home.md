@@ -1,6 +1,4 @@
-# Welcome to the DIYnote wiki!
-
-DIYnote, an [Evernote](https://evernote.com/) clone, is a website where users can take notes, create notebooks and categorize notes by using tags.   
+Welcome to the DIYnote wiki, an [Evernote](https://evernote.com/) clone! 
 
 ## [MVP Feature List](./MVP-feature-list)
 
