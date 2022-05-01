@@ -22,7 +22,7 @@ DIYnote, an [Evernote](https://evernote.com/) clone, is a website where users ca
 ## 5. Tags 
 - Upon logging in, users can see their tags. 
 - Logged-in users can create, update and delete tags. 
-- Logged-in users can tag their own notes. 
+- Logged-in users can add/remove tags to/from their own notes. 
 
 ## 6. Production ReadMe
 
