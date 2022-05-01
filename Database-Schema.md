@@ -11,6 +11,16 @@
 - A user has many notebooks
 - A user has many tags
 
+## `notebooks table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----: |
+| id            | integer       | PK, not null |
+| name          | string |  |
+| userId        | integer| foreign key, not null |
+* `userId` references `users` table
+- Many notebooks belong to a user
+- A notebook has many notes
+
 ## `notes table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
@@ -24,16 +34,6 @@
 - Many notes belong to a user
 - Many notes belong to a notebook 
 - A note has many note_tags
-
-## `notebooks table`
-| column names  | data type     | details|
-| ------------- |:-------------:| -----: |
-| id            | integer       | PK, not null |
-| name          | string |  |
-| userId        | integer| foreign key, not null |
-* `userId` references `users` table
-- Many notebooks belong to a user
-- A notebook has many notes
 
 ## `tags table`
 | column names  | data type     | details|
