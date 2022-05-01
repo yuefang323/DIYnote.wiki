@@ -39,7 +39,7 @@
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| name          | string | not null |
+| name          | string | not null, unique |
 | userId        | integer| foreign key, not null |
 * `userId` references `users` table
 - Many tags belong to a user 
