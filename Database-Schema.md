@@ -1,4 +1,3 @@
-# Postgres Database Schema
 ![DIYnote_db_schema](https://user-images.githubusercontent.com/94598069/166122402-eb923857-0ae3-4364-8dcc-9ef0487a2362.jpg)
 
 ## `users table`
