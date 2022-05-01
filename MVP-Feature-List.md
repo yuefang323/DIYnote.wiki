@@ -8,7 +8,7 @@ DIYnote, an [Evernote](https://evernote.com/) clone, is a website where users ca
 - Logged-in users can take notes, create notebooks and add tags to notes. 
 - Logged-in users are redirected to their user page which displays their notes and notebooks. 
 - Upon logging out, users are redirected to the home page.
-- Unauthorized users can only have access to the home page. 
+- Unauthorized users can only have access to the home/log-in/sign-up page. 
 
 ## 3. Notes 
 - Upon logging in, users can see a preview of their notes. 
