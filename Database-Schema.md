@@ -15,7 +15,7 @@
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| name          | string |  |
+| name          | string | not null |
 | userId        | integer| foreign key, not null |
 * `userId` references `users` table
 - Many notebooks belong to a user
