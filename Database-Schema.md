@@ -34,7 +34,7 @@
 - Many notes belong to a user
 - Many notes belong to a notebook 
 - A note has many note_tags
-- Many notes has many tags through note_tags table
+- Many notes belong to many tags through note_tags table
 
 ## `tags table`
 | column names  | data type     | details|
@@ -45,7 +45,7 @@
 * `userId` references `users` table
 - Many tags belong to a user 
 - A tag has many note_tags
-- Many tags has many notes through note_tags table
+- Many tags belong to many notes through note_tags table
 
 ## `note_tags table`
 | column names  | data type     | details|
