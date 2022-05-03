@@ -4,7 +4,7 @@ Welcome to the DIYnote wiki, an [Evernote](https://evernote.com/) clone!
 
 List of features needed for the minimum viable product, MVP
 
-## [Data Schema](./database-schema)
+## [Database Schema](./database-schema)
 
 Schema of the PostgresQL database
 
