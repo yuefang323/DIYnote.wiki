@@ -27,7 +27,7 @@
 | id            | integer       | PK, not null |
 | title         | string |  |
 | content       | text | not null |
-| notebookId   | integer | foreign key, not null |
+| notebookId   | integer | foreign key |
 | userId        | integer| foreign key, not null |
 * `notebookId` references `notebooks table`
 * `userId` references `users` table
