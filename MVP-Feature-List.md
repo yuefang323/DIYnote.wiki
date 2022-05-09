@@ -27,3 +27,4 @@ DIYnote, an [Evernote](https://evernote.com/) clone, is a website where users ca
 ## 6. Production ReadMe
 
 ## 7. Bonus Features
+- Search Notebooks
